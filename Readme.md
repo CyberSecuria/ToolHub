@@ -1,9 +1,5 @@
 <div align="center">
-  <table align="center" border="5" cellpadding="4" cellspacing="0">
-    <tr>
-      <td><img width="54" height="54" alt="ToolHub Logo" src="https://github.com/user-attachments/assets/a66786b6-3341-427b-9d4d-b29920b29ddd" /></td>
-    </tr>
-  </table>
+  <img width="54" height="54" alt="ToolHub Logo" src="https://github.com/user-attachments/assets/a66786b6-3341-427b-9d4d-b29920b29ddd" />
 
   # ToolHub
 
