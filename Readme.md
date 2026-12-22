@@ -1,5 +1,9 @@
 <div align="center">
-  <kbd><img width="54" height="54" alt="ToolHub Logo" src="https://github.com/user-attachments/assets/a66786b6-3341-427b-9d4d-b29920b29ddd" /></kbd>
+  <table align="center" border="5" cellpadding="4" cellspacing="0">
+    <tr>
+      <td><img width="54" height="54" alt="ToolHub Logo" src="https://github.com/user-attachments/assets/a66786b6-3341-427b-9d4d-b29920b29ddd" /></td>
+    </tr>
+  </table>
 
   # ToolHub
 
@@ -7,9 +11,9 @@
 
   *Découvrez, filtrez, sauvegardez et gérez vos outils SaaS, logiciels et ressources.*
 
-  ![Node.js](https://img.shields.io/badge/Node.js-18%2B-339933?logo=node.js&logoColor=white)
-  ![Express](https://img.shieldsields.io/badge/Express-5.1.0-000000?logo=express&logoColor=white)
-  ![MySQL](https://img.shields.io/badge/MySQL-2-4479A1?logo=mysql&logoColor=white)
+  ![Node.js](https://img.shields.io/badge/Node.js-18%2B-339933)
+  ![Express](https://img.shields.io/badge/Express-5.1.0-000000)
+  ![MySQL](https://img.shields.io/badge/MySQL-2-4479A1)
   ![JWT](https://img.shields.io/badge/Auth-JWT-orange)
   ![License](https://img.shields.io/badge/License-MIT-blue)
 
@@ -17,9 +21,11 @@
 
 ---
 
-|  |
-| --- |
-| <div align="center"><kbd><img width="926" height="385" alt="ToolHub Preview" src="https://github.com/user-attachments/assets/cc11b061-453a-4f80-95fd-2cb3f983454c" /></kbd></div> |
+<table align="center" border="5" cellpadding="4" cellspacing="0">
+  <tr>
+    <td><img width="926" height="385" alt="ToolHub Preview" src="https://github.com/user-attachments/assets/cc11b061-453a-4f80-95fd-2cb3f983454c" /></td>
+  </tr>
+</table>
 
 ---
 
@@ -48,7 +54,7 @@
 
 ### 🔍 Découverte et Gestion d'Outils
 
-<table align="right">
+<table align="right" border="5" cellpadding="4" cellspacing="0">
   <tr>
     <td><img width="293" height="175" alt="Filtres" src="https://github.com/user-attachments/assets/d4874927-0f1a-4ba3-af31-4ee5702a64e7" /></td>
   </tr>
@@ -82,7 +88,7 @@
 
 ### 🎨 Interface
 
-<table align="right">
+<table align="right" border="5" cellpadding="4" cellspacing="0">
   <tr>
     <td><img width="161" height="199" alt="Mobile UI" src="https://github.com/user-attachments/assets/69971e82-b9fe-4b5c-bada-c0d32575a7e3" /></td>
   </tr>
