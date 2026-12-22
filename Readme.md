@@ -1,5 +1,5 @@
 <div align="center">
-  <img border="1" width="54" height="54" alt="ToolHub Logo" src="https://github.com/user-attachments/assets/a66786b6-3341-427b-9d4d-b29920b29ddd" />
+  <img border="3" bordercolor="#000000" width="54" height="54" alt="ToolHub Logo" src="https://github.com/user-attachments/assets/a66786b6-3341-427b-9d4d-b29920b29ddd" />
 
   # ToolHub
 
@@ -7,18 +7,18 @@
 
   *Découvrez, filtrez, sauvegardez et gérez vos outils SaaS, logiciels et ressources.*
 
-  <img border="1" alt="Node.js" src="https://img.shields.io/badge/Node.js-18%2B-339933?logo=node.js&logoColor=white" />
-  <img border="1" alt="Express" src="https://img.shields.io/badge/Express-5.1.0-000000?logo=express&logoColor=white" />
-  <img border="1" alt="MySQL" src="https://img.shields.io/badge/MySQL-2-4479A1?logo=mysql&logoColor=white" />
-  <img border="1" alt="JWT" src="https://img.shields.io/badge/Auth-JWT-orange" />
-  <img border="1" alt="License" src="https://img.shields.io/badge/License-MIT-blue" />
+  <img border="3" bordercolor="#000000" alt="Node.js" src="https://img.shieldsields.io/badge/Node.js-18%2B-339933?logo=node.js&logoColor=white" />
+  <img border="3" bordercolor="#000000" alt="Express" src="https://img.shieldsields.io/badge/Express-5.1.0-000000?logo=express&logoColor=white" />
+  <img border="3" bordercolor="#000000" alt="MySQL" src="https://img.shields.io/badge/MySQL-2-4479A1?logo=mysql&logoColor=white" />
+  <img border="3" bordercolor="#000000" alt="JWT" src="https://img.shields.io/badge/Auth-JWT-orange" />
+  <img border="3" bordercolor="#000000" alt="License" src="https://img.shields.io/badge/License-MIT-blue" />
 
 </div>
 
 ---
 
 <div align="center">
-  <img border="1" width="926" height="385" alt="ToolHub Preview" src="https://github.com/user-attachments/assets/cc11b061-453a-4f80-95fd-2cb3f983454c" />
+  <img border="3" bordercolor="#000000" width="926" height="385" alt="ToolHub Preview" src="https://github.com/user-attachments/assets/cc11b061-453a-4f80-95fd-2cb3f983454c" />
 </div>
 
 ---
@@ -48,7 +48,7 @@
 
 ### 🔍 Découverte et Gestion d'Outils
 
-<img align="right" border="1" width="293" height="175" alt="Filtres" src="https://github.com/user-attachments/assets/d4874927-0f1a-4ba3-af31-4ee5702a64e7" />
+<img align="right" border="3" bordercolor="#000000" width="293" height="175" alt="Filtres" src="https://github.com/user-attachments/assets/d4874927-0f1a-4ba3-af31-4ee5702a64e7" />
 
 - Page d'accueil dynamique avec cartes d'outils
 - Système de filtres avancés (catégories, plateformes, OS, notations)
@@ -78,7 +78,7 @@
 
 ### 🎨 Interface
 
-<img align="right" border="1" width="161" height="199" alt="Mobile UI" src="https://github.com/user-attachments/assets/69971e82-b9fe-4b5c-bada-c0d32575a7e3" />
+<img align="right" border="3" bordercolor="#000000" width="161" height="199" alt="Mobile UI" src="https://github.com/user-attachments/assets/69971e82-b9fe-4b5c-bada-c0d32575a7e3" />
 
 - Design moderne avec glassmorphism
 - Responsive (desktop, tablette, mobile)
